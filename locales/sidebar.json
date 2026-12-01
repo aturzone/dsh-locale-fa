@@ -1,0 +1,12 @@
+{
+  "panels.unpinTooltip": "برداشتن سنجاق از نوار کنار چپ",
+  "panels.unpin": "برداشتن سنجاق {name} از نوار کنار",
+  "session.new": "نشست جدید",
+  "session.new.label": "نشست جدید",
+  "toggle.open": "باز کردن نوار کنار",
+  "toggle.collapse": "جمع کردن نوار کنار",
+  "panels.label": "پنل‌های سراسری",
+  "navigation.label": "پیمایش",
+  "panels.more": "بیشتر",
+  "version.copied": "نسخه کپی شد"
+}

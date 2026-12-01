@@ -1,0 +1,2673 @@
+{
+  "dsh": "0.2.2-rc.5",
+  "generatedFrom": "installed @deepseek-ai/dsh-client-* locale sources",
+  "namespaces": {
+    "common": {
+      "ok": {
+        "p": []
+      },
+      "cancel": {
+        "p": []
+      },
+      "close": {
+        "p": []
+      },
+      "copy": {
+        "p": []
+      },
+      "copied": {
+        "p": []
+      },
+      "codeBlock.title": {
+        "p": []
+      },
+      "codeBlock.wrap": {
+        "p": []
+      },
+      "codeBlock.unwrap": {
+        "p": []
+      },
+      "copy.failed": {
+        "p": []
+      },
+      "copy.value": {
+        "p": []
+      },
+      "copy.json": {
+        "p": []
+      },
+      "copy.path": {
+        "p": []
+      },
+      "copy.prettyJson": {
+        "p": []
+      },
+      "copy.compactJson": {
+        "p": []
+      },
+      "copy.optionsHint": {
+        "p": [
+          "action"
+        ]
+      },
+      "retry": {
+        "p": []
+      },
+      "loading": {
+        "p": []
+      },
+      "load.failed": {
+        "p": []
+      },
+      "submit": {
+        "p": []
+      },
+      "submitting": {
+        "p": []
+      },
+      "next": {
+        "p": []
+      },
+      "previous": {
+        "p": []
+      },
+      "skip": {
+        "p": []
+      },
+      "delete": {
+        "p": []
+      },
+      "edit": {
+        "p": []
+      },
+      "save": {
+        "p": []
+      },
+      "search": {
+        "p": []
+      },
+      "more": {
+        "p": []
+      },
+      "collapse": {
+        "p": []
+      },
+      "expand": {
+        "p": []
+      },
+      "back": {
+        "p": []
+      },
+      "brand.localBuild": {
+        "p": []
+      },
+      "workspace.defaultName": {
+        "p": []
+      },
+      "unknown": {
+        "p": []
+      },
+      "none": {
+        "p": []
+      },
+      "truncated": {
+        "p": []
+      },
+      "json.label": {
+        "p": []
+      },
+      "markdown.footnotes": {
+        "p": []
+      },
+      "markdown.truncatedCharacters": {
+        "p": [
+          "total"
+        ]
+      },
+      "number.thousand": {
+        "p": [
+          "value"
+        ]
+      },
+      "number.million": {
+        "p": [
+          "value"
+        ]
+      }
+    },
+    "settings.locale": {
+      "language.title": {
+        "p": []
+      }
+    },
+    "chat": {
+      "message.stepProcess.thinking": {
+        "p": []
+      },
+      "message.stepProcess.read": {
+        "p": []
+      },
+      "message.stepProcess.readImage": {
+        "p": []
+      },
+      "message.stepProcess.write": {
+        "p": []
+      },
+      "message.stepProcess.search": {
+        "p": []
+      },
+      "message.stepProcess.edit": {
+        "p": []
+      },
+      "message.stepProcess.commands": {
+        "p": []
+      },
+      "message.stepProcess.code": {
+        "p": []
+      },
+      "message.stepProcess.webSearch": {
+        "p": []
+      },
+      "message.stepProcess.webFetch": {
+        "p": []
+      },
+      "message.stepProcess.subagents": {
+        "p": []
+      },
+      "message.stepProcess.plan": {
+        "p": []
+      },
+      "message.stepProcess.questions": {
+        "p": []
+      },
+      "message.stepProcess.tools": {
+        "p": []
+      },
+      "message.stepProcess.prepare.read": {
+        "p": []
+      },
+      "message.stepProcess.prepare.readImage": {
+        "p": []
+      },
+      "message.stepProcess.prepare.write": {
+        "p": []
+      },
+      "message.stepProcess.prepare.search": {
+        "p": []
+      },
+      "message.stepProcess.prepare.edit": {
+        "p": []
+      },
+      "message.stepProcess.prepare.commands": {
+        "p": []
+      },
+      "message.stepProcess.prepare.code": {
+        "p": []
+      },
+      "message.stepProcess.prepare.webSearch": {
+        "p": []
+      },
+      "message.stepProcess.prepare.webFetch": {
+        "p": []
+      },
+      "message.stepProcess.prepare.subagents": {
+        "p": []
+      },
+      "message.stepProcess.prepare.plan": {
+        "p": []
+      },
+      "message.stepProcess.prepare.questions": {
+        "p": []
+      },
+      "message.stepProcess.prepare.tools": {
+        "p": []
+      },
+      "message.stepProcess.done.thinking": {
+        "p": []
+      },
+      "message.stepProcess.done.read": {
+        "p": []
+      },
+      "message.stepProcess.done.readImage": {
+        "p": []
+      },
+      "message.stepProcess.done.write": {
+        "p": []
+      },
+      "message.stepProcess.done.search": {
+        "p": []
+      },
+      "message.stepProcess.done.edit": {
+        "p": []
+      },
+      "message.stepProcess.done.commands": {
+        "p": []
+      },
+      "message.stepProcess.done.code": {
+        "p": []
+      },
+      "message.stepProcess.done.webSearch": {
+        "p": []
+      },
+      "message.stepProcess.done.webFetch": {
+        "p": []
+      },
+      "message.stepProcess.done.subagents": {
+        "p": []
+      },
+      "message.stepProcess.done.plan": {
+        "p": []
+      },
+      "message.stepProcess.done.questions": {
+        "p": []
+      },
+      "message.stepProcess.done.tools": {
+        "p": []
+      },
+      "message.stepProcess.done.context": {
+        "p": []
+      },
+      "message.stepProcess.joinTwo": {
+        "p": [
+          "first",
+          "second"
+        ]
+      },
+      "message.stepProcess.comma": {
+        "p": []
+      },
+      "message.stepProcess.sharedPrefix": {
+        "p": [],
+        "empty": true
+      },
+      "message.stepProcess.more": {
+        "p": [
+          "title"
+        ]
+      },
+      "message.trigger.request": {
+        "p": []
+      },
+      "message.trigger.goal": {
+        "p": []
+      },
+      "message.trigger.agent": {
+        "p": []
+      },
+      "message.trigger.team": {
+        "p": []
+      },
+      "message.trigger.subagent": {
+        "p": []
+      },
+      "message.trigger.subagent.completed": {
+        "p": []
+      },
+      "message.trigger.subagent.aborted": {
+        "p": []
+      },
+      "message.trigger.subagent.error": {
+        "p": []
+      },
+      "message.trigger.subagent.maxTokens": {
+        "p": []
+      },
+      "message.trigger.subagent.refusal": {
+        "p": []
+      },
+      "message.trigger.subagent.unknown": {
+        "p": []
+      },
+      "message.trigger.github": {
+        "p": []
+      },
+      "message.trigger.webhook": {
+        "p": []
+      },
+      "message.trigger.schedule": {
+        "p": []
+      },
+      "message.trigger.job": {
+        "p": []
+      },
+      "message.trigger.plugin": {
+        "p": []
+      },
+      "message.trigger.explanation": {
+        "p": []
+      },
+      "message.turnProcess.worked": {
+        "p": []
+      },
+      "message.turnProcess.took": {
+        "p": []
+      },
+      "message.turnProcess.failed": {
+        "p": []
+      },
+      "view.chat": {
+        "p": []
+      },
+      "image.open": {
+        "p": []
+      },
+      "image.loading": {
+        "p": []
+      },
+      "image.failed": {
+        "p": []
+      },
+      "image.dialog": {
+        "p": []
+      },
+      "image.close": {
+        "p": []
+      },
+      "number.groupSeparator": {
+        "p": []
+      },
+      "duration.compactSeconds": {
+        "p": [
+          "seconds"
+        ]
+      },
+      "duration.compactMinutes": {
+        "p": [
+          "minutes",
+          "seconds"
+        ]
+      },
+      "duration.milliseconds": {
+        "p": [
+          "milliseconds"
+        ]
+      },
+      "stats.counts": {
+        "p": [
+          "turns",
+          "steps"
+        ]
+      },
+      "stats.cacheHit": {
+        "p": [
+          "percent"
+        ]
+      },
+      "stats.dialog.title": {
+        "p": []
+      },
+      "stats.dialog.usageTitle": {
+        "p": []
+      },
+      "stats.dialog.llmTime": {
+        "p": []
+      },
+      "stats.dialog.toolTime": {
+        "p": []
+      },
+      "stats.dialog.ttft": {
+        "p": []
+      },
+      "stats.dialog.speed": {
+        "p": []
+      },
+      "chat.loadingHistory": {
+        "p": []
+      },
+      "chat.loadError": {
+        "p": [
+          "message",
+          "code"
+        ]
+      },
+      "chat.loadOlder": {
+        "p": []
+      },
+      "chat.loadingOlder": {
+        "p": []
+      },
+      "chat.processingOlder": {
+        "p": []
+      },
+      "chat.retryOlder": {
+        "p": []
+      },
+      "chat.historyStart": {
+        "p": []
+      },
+      "chat.toBottom": {
+        "p": []
+      },
+      "chat.deepDiving": {
+        "p": []
+      },
+      "chat.deepDivingFor": {
+        "p": [
+          "duration"
+        ]
+      },
+      "chat.turnNavigation.label": {
+        "p": []
+      },
+      "chat.turnNavigation.jump": {
+        "p": [
+          "turn"
+        ]
+      },
+      "chat.turnNavigation.jumpLoad": {
+        "p": [
+          "turn"
+        ]
+      },
+      "chat.turnNavigation.turn": {
+        "p": [
+          "turn"
+        ]
+      },
+      "settings.performance.title": {
+        "p": []
+      },
+      "settings.performance.description": {
+        "p": []
+      },
+      "settings.performance.compact": {
+        "p": []
+      },
+      "settings.performance.detailed": {
+        "p": []
+      },
+      "settings.links.title": {
+        "p": []
+      },
+      "settings.links.description": {
+        "p": []
+      },
+      "settings.links.sidebar": {
+        "p": []
+      },
+      "settings.links.newTab": {
+        "p": []
+      },
+      "settings.transcript.title": {
+        "p": []
+      },
+      "settings.transcript.description": {
+        "p": []
+      },
+      "settings.collapse.title": {
+        "p": []
+      },
+      "settings.collapse.description": {
+        "p": []
+      },
+      "settings.collapse.completion": {
+        "p": []
+      },
+      "settings.collapse.nextInput": {
+        "p": []
+      },
+      "settings.foldedReplies.title": {
+        "p": []
+      },
+      "settings.foldedReplies.description": {
+        "p": []
+      },
+      "settings.foldedReplies.all": {
+        "p": []
+      },
+      "settings.foldedReplies.final": {
+        "p": []
+      },
+      "settings.transcript.compact": {
+        "p": []
+      },
+      "settings.transcript.standard": {
+        "p": []
+      },
+      "settings.transcript.detailed": {
+        "p": []
+      },
+      "settings.transcript.verbose": {
+        "p": []
+      },
+      "fileOpen.title": {
+        "p": []
+      },
+      "fileOpen.unknown": {
+        "p": []
+      },
+      "message.extraBlock": {
+        "p": []
+      },
+      "message.systemPrompt": {
+        "p": []
+      },
+      "message.systemPromptUpdate": {
+        "p": []
+      },
+      "message.toolAdded": {
+        "p": [
+          "name"
+        ]
+      },
+      "message.toolRemoved": {
+        "p": [
+          "name"
+        ]
+      },
+      "message.toolsAdded": {
+        "p": [
+          "names"
+        ]
+      },
+      "message.toolsAddedCount": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.toolsChanged": {
+        "p": [
+          "added",
+          "removed"
+        ]
+      },
+      "message.toolsRemoved": {
+        "p": [
+          "names"
+        ]
+      },
+      "message.toolsRemovedCount": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.toolsUpdated": {
+        "p": []
+      },
+      "message.contextInjection": {
+        "p": []
+      },
+      "message.contextRecall": {
+        "p": []
+      },
+      "message.referenceSummary": {
+        "p": [
+          "labels"
+        ]
+      },
+      "message.referenceSeparator": {
+        "p": []
+      },
+      "message.context.instructions.loaded": {
+        "p": []
+      },
+      "message.context.instructions.added": {
+        "p": []
+      },
+      "message.context.instructions.updated": {
+        "p": []
+      },
+      "message.context.instructions.removed": {
+        "p": []
+      },
+      "message.context.catalog.replaced": {
+        "p": []
+      },
+      "message.context.catalog.more": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.context.snapshot.supersedes": {
+        "p": []
+      },
+      "message.context.relay.from": {
+        "p": [
+          "session"
+        ]
+      },
+      "message.context.recall.counts": {
+        "p": [
+          "retained",
+          "omitted"
+        ]
+      },
+      "message.context.recall.truncated": {
+        "p": []
+      },
+      "message.compaction": {
+        "p": []
+      },
+      "message.compaction.running": {
+        "p": []
+      },
+      "message.compaction.completed": {
+        "p": [
+          "items",
+          "tokens"
+        ]
+      },
+      "message.compaction.expand": {
+        "p": []
+      },
+      "message.compaction.unavailable": {
+        "p": []
+      },
+      "message.compaction.commandTitle": {
+        "p": []
+      },
+      "message.think": {
+        "p": []
+      },
+      "message.unknownSurface": {
+        "p": [
+          "type"
+        ]
+      },
+      "message.unknownBlock": {
+        "p": []
+      },
+      "message.turnProcess.toolCalls.one": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.turnProcess.toolCalls.other": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.turnProcess.messages.one": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.turnProcess.messages.other": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.turnProcess.subagents.one": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.turnProcess.subagents.other": {
+        "p": [
+          "count"
+        ]
+      },
+      "message.turnProcess.thoughtForAWhile": {
+        "p": []
+      },
+      "message.turnProcess.separator": {
+        "p": []
+      },
+      "message.stopped": {
+        "p": []
+      },
+      "message.branch": {
+        "p": []
+      },
+      "message.branchUnavailable": {
+        "p": []
+      },
+      "message.retry.active": {
+        "p": []
+      },
+      "message.retry.cancelled": {
+        "p": []
+      },
+      "message.retry.started": {
+        "p": []
+      },
+      "message.continuation.requested": {
+        "p": []
+      },
+      "message.retry.scheduled": {
+        "p": []
+      },
+      "message.retry.status": {
+        "p": [
+          "label",
+          "retry",
+          "maximum",
+          "seconds"
+        ]
+      },
+      "message.retry.delay": {
+        "p": []
+      },
+      "message.retry.failure": {
+        "p": []
+      },
+      "message.failure.auth": {
+        "p": []
+      },
+      "message.taskStopped": {
+        "p": []
+      },
+      "message.failure.accountSignedOut": {
+        "p": []
+      },
+      "message.failure.interrupted": {
+        "p": []
+      },
+      "message.failure.accountSignInRequired": {
+        "p": []
+      },
+      "message.failure.quota": {
+        "p": []
+      },
+      "message.turnError": {
+        "p": []
+      },
+      "message.maxTokens": {
+        "p": []
+      },
+      "message.maxTokens.hint": {
+        "p": []
+      },
+      "message.tokensPerSecond": {
+        "p": [
+          "tps"
+        ]
+      },
+      "message.turnUsage.title": {
+        "p": []
+      },
+      "message.turnUsage.consumed": {
+        "p": [
+          "total"
+        ]
+      },
+      "message.turnUsage.model": {
+        "p": []
+      },
+      "message.turnUsage.cacheHit": {
+        "p": []
+      },
+      "message.turnUsage.input": {
+        "p": []
+      },
+      "message.turnUsage.cacheRead": {
+        "p": []
+      },
+      "message.turnUsage.cacheWrite": {
+        "p": []
+      },
+      "message.turnUsage.output": {
+        "p": []
+      },
+      "message.turnUsage.reasoning": {
+        "p": [
+          "tokens"
+        ]
+      },
+      "message.turnUsage.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "duration.secondUnit": {
+        "p": []
+      },
+      "duration.minuteUnit": {
+        "p": []
+      },
+      "duration.hourUnit": {
+        "p": []
+      },
+      "command.running": {
+        "p": []
+      },
+      "command.failed": {
+        "p": []
+      },
+      "command.done": {
+        "p": []
+      },
+      "command.title": {
+        "p": []
+      },
+      "row.running": {
+        "p": []
+      },
+      "row.failed": {
+        "p": []
+      },
+      "json.truncated": {
+        "p": [
+          "total"
+        ]
+      },
+      "clock.md": {
+        "p": [
+          "m",
+          "d"
+        ]
+      },
+      "clock.ymd": {
+        "p": [
+          "y",
+          "m",
+          "d"
+        ]
+      }
+    },
+    "conversation": {
+      "quote.remove": {
+        "p": []
+      },
+      "shortcut.newline": {
+        "p": []
+      },
+      "shortcut.complementary": {
+        "p": []
+      },
+      "shortcut.slash": {
+        "p": []
+      },
+      "shortcut.mention": {
+        "p": []
+      },
+      "hint.plan": {
+        "p": []
+      },
+      "hint.goal": {
+        "p": []
+      },
+      "hint.goal.active": {
+        "p": []
+      },
+      "placeholder.plan": {
+        "p": []
+      },
+      "placeholder.default": {
+        "p": []
+      },
+      "placeholder.unavailable": {
+        "p": []
+      },
+      "placeholder.hero": {
+        "p": []
+      },
+      "placeholder.workspace": {
+        "p": []
+      },
+      "placeholder.steerQueue": {
+        "p": []
+      },
+      "input.commands": {
+        "p": []
+      },
+      "input.file": {
+        "p": []
+      },
+      "input.stop": {
+        "p": []
+      },
+      "input.send": {
+        "p": []
+      },
+      "input.continue": {
+        "p": []
+      },
+      "input.sending": {
+        "p": []
+      },
+      "input.send.queue": {
+        "p": []
+      },
+      "input.send.steer": {
+        "p": []
+      },
+      "attachment.pending": {
+        "p": []
+      },
+      "attachment.scrollLeft": {
+        "p": []
+      },
+      "attachment.scrollRight": {
+        "p": []
+      },
+      "attachment.dropTitle": {
+        "p": []
+      },
+      "attachment.dropDesc": {
+        "p": [
+          "count",
+          "size"
+        ]
+      },
+      "attachment.dropBlocked": {
+        "p": []
+      },
+      "attachment.directoryDesktopOnly": {
+        "p": []
+      },
+      "attachment.pathUnavailable": {
+        "p": []
+      },
+      "attachment.pathUnsupported": {
+        "p": []
+      },
+      "image.pending": {
+        "p": []
+      },
+      "image.openOriginal": {
+        "p": []
+      },
+      "image.openOriginalLabel": {
+        "p": [
+          "label"
+        ]
+      },
+      "image.remove": {
+        "p": [
+          "name"
+        ]
+      },
+      "image.original": {
+        "p": []
+      },
+      "image.label": {
+        "p": []
+      },
+      "image.loadFailed": {
+        "p": []
+      },
+      "image.loading": {
+        "p": []
+      },
+      "image.preview": {
+        "p": []
+      },
+      "image.closePreview": {
+        "p": []
+      },
+      "image.unsupportedType": {
+        "p": []
+      },
+      "image.tooMany": {
+        "p": [
+          "count"
+        ]
+      },
+      "image.fileTooLarge": {
+        "p": [
+          "size"
+        ]
+      },
+      "image.totalTooLarge": {
+        "p": [
+          "size"
+        ]
+      },
+      "image.tooManyPixels": {
+        "p": []
+      },
+      "image.dimensionTooLarge": {
+        "p": [
+          "size"
+        ]
+      },
+      "image.modelUnsupported": {
+        "p": []
+      },
+      "image.sendFailed": {
+        "p": [
+          "reason"
+        ]
+      },
+      "file.pending": {
+        "p": []
+      },
+      "file.remove": {
+        "p": [
+          "name"
+        ]
+      },
+      "file.uploading": {
+        "p": []
+      },
+      "file.uploadFailed": {
+        "p": []
+      },
+      "file.retry": {
+        "p": [
+          "name"
+        ]
+      },
+      "file.stillUploading": {
+        "p": []
+      },
+      "file.sessionUnavailable": {
+        "p": []
+      },
+      "file.notStaged": {
+        "p": []
+      },
+      "file.label": {
+        "p": []
+      },
+      "context.aria": {
+        "p": [
+          "percent"
+        ]
+      },
+      "context.used": {
+        "p": []
+      },
+      "context.system": {
+        "p": []
+      },
+      "context.tools": {
+        "p": []
+      },
+      "context.messages": {
+        "p": []
+      },
+      "settings.enter.title": {
+        "p": []
+      },
+      "settings.enter.description": {
+        "p": []
+      },
+      "settings.enter.queue": {
+        "p": []
+      },
+      "settings.enter.steer": {
+        "p": []
+      },
+      "hero.headline": {
+        "p": []
+      },
+      "hero.preview": {
+        "p": []
+      },
+      "hero.chooseWorkspace": {
+        "p": []
+      },
+      "header.more": {
+        "p": []
+      },
+      "session.hierarchy": {
+        "p": []
+      },
+      "session.moreViews": {
+        "p": []
+      },
+      "todo.title": {
+        "p": []
+      },
+      "todo.progress.done": {
+        "p": [
+          "done"
+        ]
+      },
+      "todo.progress.active": {
+        "p": [
+          "active"
+        ]
+      },
+      "todo.progress.pending": {
+        "p": [
+          "pending"
+        ]
+      },
+      "todo.status.completed": {
+        "p": []
+      },
+      "todo.status.inProgress": {
+        "p": []
+      },
+      "todo.status.pending": {
+        "p": []
+      },
+      "todo.rowTitle": {
+        "p": []
+      },
+      "tool.title.createGoal": {
+        "p": []
+      },
+      "tool.title.getGoal": {
+        "p": []
+      },
+      "tool.title.updateGoal": {
+        "p": []
+      },
+      "tool.preparing.content": {
+        "p": [
+          "kilobytes"
+        ]
+      },
+      "tool.title.createSchedule": {
+        "p": []
+      },
+      "tool.title.listSchedules": {
+        "p": []
+      },
+      "tool.title.viewSchedule": {
+        "p": []
+      },
+      "tool.title.editSchedule": {
+        "p": []
+      },
+      "tool.title.deleteSchedule": {
+        "p": []
+      },
+      "tool.title.updateSchedule": {
+        "p": []
+      },
+      "detail.state": {
+        "p": []
+      },
+      "detail.todo.completed": {
+        "p": []
+      },
+      "detail.todo.in_progress": {
+        "p": []
+      },
+      "detail.todo.pending": {
+        "p": []
+      },
+      "detail.todo.empty": {
+        "p": []
+      },
+      "todo.diff.initial": {
+        "p": []
+      },
+      "todo.diff.compare": {
+        "p": []
+      },
+      "todo.diff.unavailable": {
+        "p": []
+      },
+      "todo.diff.noChanges": {
+        "p": []
+      },
+      "todo.diff.added": {
+        "p": [
+          "count"
+        ]
+      },
+      "todo.diff.updated": {
+        "p": [
+          "count"
+        ]
+      },
+      "todo.diff.removed": {
+        "p": [
+          "count"
+        ]
+      },
+      "todo.diff.unchanged": {
+        "p": [
+          "count"
+        ]
+      },
+      "todo.diff.addedItem": {
+        "p": []
+      },
+      "todo.diff.updatedItem": {
+        "p": []
+      },
+      "todo.diff.movedItem": {
+        "p": []
+      },
+      "todo.diff.removedItem": {
+        "p": []
+      },
+      "detail.goal.empty": {
+        "p": []
+      },
+      "detail.goal.active": {
+        "p": []
+      },
+      "detail.goal.disarmed": {
+        "p": []
+      },
+      "detail.goal.paused": {
+        "p": []
+      },
+      "detail.goal.blocked": {
+        "p": []
+      },
+      "detail.goal.complete": {
+        "p": []
+      },
+      "detail.goal.rounds": {
+        "p": []
+      },
+      "detail.goal.reason": {
+        "p": []
+      },
+      "detail.days": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.hours": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.minutes": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.seconds": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.schedule.once": {
+        "p": []
+      },
+      "detail.schedule.every": {
+        "p": [
+          "interval"
+        ]
+      },
+      "detail.schedule.when": {
+        "p": []
+      },
+      "detail.schedule.frequency": {
+        "p": []
+      },
+      "detail.schedule.scheduled": {
+        "p": []
+      },
+      "detail.schedule.overdue": {
+        "p": []
+      },
+      "detail.schedule.active": {
+        "p": []
+      },
+      "detail.schedule.paused": {
+        "p": []
+      },
+      "detail.schedule.ended": {
+        "p": []
+      },
+      "detail.schedule.empty": {
+        "p": []
+      },
+      "detail.schedule.deleted": {
+        "p": []
+      },
+      "detail.schedule.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.schedule.daily": {
+        "p": [
+          "time",
+          "zone"
+        ]
+      },
+      "detail.schedule.weekly": {
+        "p": [
+          "days",
+          "time",
+          "zone"
+        ]
+      },
+      "detail.schedule.cron": {
+        "p": [
+          "expression",
+          "zone"
+        ]
+      },
+      "detail.schedule.custom": {
+        "p": []
+      },
+      "detail.weekday.1": {
+        "p": []
+      },
+      "detail.weekday.2": {
+        "p": []
+      },
+      "detail.weekday.3": {
+        "p": []
+      },
+      "detail.weekday.4": {
+        "p": []
+      },
+      "detail.weekday.5": {
+        "p": []
+      },
+      "detail.weekday.6": {
+        "p": []
+      },
+      "detail.weekday.7": {
+        "p": []
+      },
+      "detail.weekday.join": {
+        "p": []
+      },
+      "tool.title.inspectProviders": {
+        "p": []
+      },
+      "tool.title.queryRuntime": {
+        "p": []
+      },
+      "tool.title.inspectPlugins": {
+        "p": []
+      },
+      "tool.title.workflow": {
+        "p": []
+      },
+      "tool.title.ralph": {
+        "p": []
+      },
+      "tool.title.readEvent": {
+        "p": []
+      },
+      "tool.title.searchEvents": {
+        "p": []
+      },
+      "tool.title.traceEvent": {
+        "p": []
+      },
+      "tool.title.searchSessions": {
+        "p": []
+      },
+      "tool.title.traceSession": {
+        "p": []
+      },
+      "tool.title.listModels": {
+        "p": []
+      },
+      "tool.title.subagent": {
+        "p": []
+      },
+      "tool.title.subagentFork": {
+        "p": []
+      },
+      "tool.title.listAgents": {
+        "p": []
+      },
+      "tool.title.sendMessage": {
+        "p": []
+      },
+      "tool.title.interruptAgent": {
+        "p": []
+      },
+      "tool.title.listJobs": {
+        "p": []
+      },
+      "tool.title.readJob": {
+        "p": []
+      },
+      "tool.title.killJob": {
+        "p": []
+      },
+      "tool.title.openTerminal": {
+        "p": []
+      },
+      "tool.title.readTerminal": {
+        "p": []
+      },
+      "tool.title.listTerminals": {
+        "p": []
+      },
+      "tool.title.signalTerminal": {
+        "p": []
+      },
+      "tool.title.closeTerminal": {
+        "p": []
+      },
+      "tool.title.lsp": {
+        "p": []
+      },
+      "tool.title.findDefinition": {
+        "p": []
+      },
+      "tool.title.findReferences": {
+        "p": []
+      },
+      "tool.title.findImplementation": {
+        "p": []
+      },
+      "tool.title.hoverSymbol": {
+        "p": []
+      },
+      "tool.title.spawnTeammate": {
+        "p": []
+      },
+      "tool.title.createTeamTask": {
+        "p": []
+      },
+      "tool.title.getTeamTask": {
+        "p": []
+      },
+      "tool.title.updateTeamTask": {
+        "p": []
+      },
+      "tool.title.listTeamTasks": {
+        "p": []
+      },
+      "tool.title.waitAgent": {
+        "p": []
+      },
+      "detail.recordedResult": {
+        "p": []
+      },
+      "detail.empty": {
+        "p": []
+      },
+      "detail.none": {
+        "p": []
+      },
+      "detail.yes": {
+        "p": []
+      },
+      "detail.no": {
+        "p": []
+      },
+      "detail.moreInInspect": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.status.running": {
+        "p": []
+      },
+      "detail.status.idle": {
+        "p": []
+      },
+      "detail.status.ready": {
+        "p": []
+      },
+      "detail.status.inactive": {
+        "p": []
+      },
+      "detail.status.provisioning": {
+        "p": []
+      },
+      "detail.status.failed": {
+        "p": []
+      },
+      "detail.status.corrupt": {
+        "p": []
+      },
+      "detail.status.unsupported": {
+        "p": []
+      },
+      "detail.status.unavailable": {
+        "p": []
+      },
+      "detail.status.completed": {
+        "p": []
+      },
+      "detail.status.deleted": {
+        "p": []
+      },
+      "detail.status.killed": {
+        "p": []
+      },
+      "detail.status.accepted": {
+        "p": []
+      },
+      "detail.status.queued": {
+        "p": []
+      },
+      "detail.status.exited": {
+        "p": []
+      },
+      "detail.field.id": {
+        "p": []
+      },
+      "detail.field.revision": {
+        "p": []
+      },
+      "detail.field.platform": {
+        "p": []
+      },
+      "detail.field.provider": {
+        "p": []
+      },
+      "detail.field.model": {
+        "p": []
+      },
+      "detail.field.role": {
+        "p": []
+      },
+      "detail.field.context": {
+        "p": []
+      },
+      "detail.field.owner": {
+        "p": []
+      },
+      "detail.field.ready": {
+        "p": []
+      },
+      "detail.field.dependencies": {
+        "p": []
+      },
+      "detail.field.writeScopes": {
+        "p": []
+      },
+      "detail.field.warnings": {
+        "p": []
+      },
+      "detail.field.diagnostics": {
+        "p": []
+      },
+      "detail.field.methods": {
+        "p": []
+      },
+      "detail.field.inputSchema": {
+        "p": []
+      },
+      "detail.field.outputSchema": {
+        "p": []
+      },
+      "detail.field.currentPackage": {
+        "p": []
+      },
+      "detail.field.nextPackage": {
+        "p": []
+      },
+      "detail.field.latestRun": {
+        "p": []
+      },
+      "detail.field.packages": {
+        "p": []
+      },
+      "detail.field.registrations": {
+        "p": []
+      },
+      "detail.field.props": {
+        "p": []
+      },
+      "detail.field.data": {
+        "p": []
+      },
+      "detail.field.source": {
+        "p": []
+      },
+      "detail.field.content": {
+        "p": []
+      },
+      "detail.field.message": {
+        "p": []
+      },
+      "detail.field.messageId": {
+        "p": []
+      },
+      "detail.field.root": {
+        "p": []
+      },
+      "detail.field.pid": {
+        "p": []
+      },
+      "detail.field.type": {
+        "p": []
+      },
+      "detail.field.time": {
+        "p": []
+      },
+      "detail.field.seq": {
+        "p": []
+      },
+      "detail.field.turn": {
+        "p": []
+      },
+      "detail.field.step": {
+        "p": []
+      },
+      "detail.field.callId": {
+        "p": []
+      },
+      "detail.field.agents": {
+        "p": []
+      },
+      "detail.field.result": {
+        "p": []
+      },
+      "detail.field.parent": {
+        "p": []
+      },
+      "detail.field.exitCode": {
+        "p": []
+      },
+      "detail.field.signal": {
+        "p": []
+      },
+      "detail.field.previousStatus": {
+        "p": []
+      },
+      "detail.field.agent": {
+        "p": []
+      },
+      "detail.field.agentName": {
+        "p": []
+      },
+      "detail.field.agentDescription": {
+        "p": []
+      },
+      "detail.field.job": {
+        "p": []
+      },
+      "detail.field.task": {
+        "p": []
+      },
+      "detail.field.processGroup": {
+        "p": []
+      },
+      "detail.field.availability": {
+        "p": []
+      },
+      "detail.field.bestMatch": {
+        "p": []
+      },
+      "detail.field.target": {
+        "p": []
+      },
+      "detail.field.surface": {
+        "p": []
+      },
+      "detail.agents.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.jobs.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.terminals.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.tasks.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.tasks.nextPage": {
+        "p": [
+          "cursor"
+        ]
+      },
+      "detail.locations.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.location": {
+        "p": [
+          "line",
+          "column"
+        ]
+      },
+      "detail.receipt.delivered": {
+        "p": []
+      },
+      "detail.receipt.interrupt": {
+        "p": []
+      },
+      "detail.receipt.started": {
+        "p": []
+      },
+      "detail.receipt.cancel": {
+        "p": []
+      },
+      "detail.receipt.alreadyFinished": {
+        "p": []
+      },
+      "detail.receipt.signal": {
+        "p": []
+      },
+      "detail.receipt.closed": {
+        "p": []
+      },
+      "detail.receipt.closing": {
+        "p": []
+      },
+      "detail.wait.noProgress": {
+        "p": []
+      },
+      "detail.wait.title": {
+        "p": []
+      },
+      "detail.wait.timeout": {
+        "p": []
+      },
+      "detail.wait.ended": {
+        "p": []
+      },
+      "detail.agent.reply": {
+        "p": []
+      },
+      "detail.models.title": {
+        "p": []
+      },
+      "detail.output.lines": {
+        "p": [
+          "begin",
+          "end",
+          "total"
+        ]
+      },
+      "detail.output.truncated": {
+        "p": []
+      },
+      "detail.providers.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.plugins.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.workflow.script": {
+        "p": []
+      },
+      "detail.ralph.reportedComplete": {
+        "p": []
+      },
+      "detail.ralph.reportedBlocker": {
+        "p": []
+      },
+      "detail.ralph.limit": {
+        "p": []
+      },
+      "detail.report.nextSteps": {
+        "p": []
+      },
+      "detail.trace.replacedBy": {
+        "p": []
+      },
+      "detail.trace.replacementChain": {
+        "p": []
+      },
+      "detail.trace.replaces": {
+        "p": []
+      },
+      "detail.trace.sources": {
+        "p": []
+      },
+      "detail.trace.derived": {
+        "p": []
+      },
+      "detail.trace.ancestors": {
+        "p": []
+      },
+      "detail.trace.descendants": {
+        "p": []
+      },
+      "detail.matches.count": {
+        "p": [
+          "count"
+        ]
+      },
+      "detail.matches.capped": {
+        "p": []
+      },
+      "detail.event.neighbors": {
+        "p": []
+      },
+      "todo.completed": {
+        "p": [
+          "done",
+          "total"
+        ]
+      },
+      "command.attachmentsUnsupported": {
+        "p": [
+          "command"
+        ]
+      },
+      "ask.rowTitle": {
+        "p": []
+      },
+      "ask.waiting": {
+        "p": []
+      },
+      "ask.pending": {
+        "p": []
+      },
+      "ask.pendingDetail": {
+        "p": []
+      },
+      "ask.reopen": {
+        "p": []
+      },
+      "ask.review": {
+        "p": []
+      },
+      "ask.closed": {
+        "p": []
+      },
+      "ask.closedDetail": {
+        "p": []
+      },
+      "ask.cancelled": {
+        "p": []
+      },
+      "ask.cancelledDetail": {
+        "p": []
+      },
+      "ask.interrupted": {
+        "p": []
+      },
+      "ask.interruptedDetail": {
+        "p": []
+      },
+      "ask.answered": {
+        "p": [
+          "answered",
+          "total"
+        ]
+      },
+      "ask.skipped": {
+        "p": []
+      },
+      "bash.running": {
+        "p": []
+      },
+      "bash.failed": {
+        "p": []
+      },
+      "bash.stopped": {
+        "p": []
+      },
+      "row.running": {
+        "p": []
+      },
+      "row.preparing": {
+        "p": []
+      },
+      "row.failed": {
+        "p": []
+      },
+      "row.stopped": {
+        "p": []
+      },
+      "row.commandArguments": {
+        "p": []
+      },
+      "row.input": {
+        "p": []
+      },
+      "row.output": {
+        "p": []
+      },
+      "row.inspect": {
+        "p": []
+      },
+      "row.imageSize": {
+        "p": [
+          "width",
+          "height",
+          "bytes"
+        ]
+      },
+      "row.imageSizeDownscaled": {
+        "p": [
+          "width",
+          "height",
+          "originalWidth",
+          "originalHeight",
+          "bytes"
+        ]
+      },
+      "tool.title.search": {
+        "p": []
+      },
+      "tool.title.read": {
+        "p": []
+      },
+      "tool.title.bash": {
+        "p": []
+      },
+      "tool.title.write": {
+        "p": []
+      },
+      "tool.title.edit": {
+        "p": []
+      },
+      "tool.title.applyPatch": {
+        "p": []
+      },
+      "tool.title.code": {
+        "p": []
+      },
+      "tool.title.generic": {
+        "p": []
+      },
+      "tool.title.inspect": {
+        "p": []
+      },
+      "tool.title.runCordis": {
+        "p": []
+      },
+      "tool.title.stopCordis": {
+        "p": []
+      },
+      "tool.title.removeCordis": {
+        "p": []
+      },
+      "tool.title.pwsh": {
+        "p": []
+      },
+      "tool.title.readImage": {
+        "p": []
+      },
+      "tool.title.officeRender": {
+        "p": []
+      },
+      "tool.title.officeConvert": {
+        "p": []
+      },
+      "tool.title.officeRecalculate": {
+        "p": []
+      },
+      "tool.title.grep": {
+        "p": []
+      },
+      "tool.title.glob": {
+        "p": []
+      },
+      "tool.title.webSearch": {
+        "p": []
+      },
+      "tool.title.webFetch": {
+        "p": []
+      },
+      "tool.autoReviewRejected": {
+        "p": []
+      },
+      "tool.autoReviewNotExecuted": {
+        "p": [
+          "reason"
+        ]
+      },
+      "tool.autoReviewReasonFallback": {
+        "p": []
+      },
+      "diff.collapseAria": {
+        "p": []
+      },
+      "diff.expandAria": {
+        "p": [
+          "count"
+        ]
+      },
+      "diff.expandRest": {
+        "p": [
+          "count"
+        ]
+      },
+      "read.window": {
+        "p": [
+          "shown",
+          "total"
+        ]
+      },
+      "read.collapseAria": {
+        "p": []
+      },
+      "read.expandAria": {
+        "p": [
+          "count"
+        ]
+      },
+      "read.expandRest": {
+        "p": [
+          "count"
+        ]
+      },
+      "search.paths": {
+        "p": [
+          "shown"
+        ]
+      },
+      "search.paths.truncated": {
+        "p": [
+          "shown",
+          "total"
+        ]
+      },
+      "search.matches": {
+        "p": [
+          "shown",
+          "files"
+        ]
+      },
+      "search.matches.truncated": {
+        "p": [
+          "shown",
+          "total",
+          "files"
+        ]
+      },
+      "search.noResults": {
+        "p": []
+      },
+      "search.collapseAria": {
+        "p": []
+      },
+      "search.expandAria": {
+        "p": [
+          "count"
+        ]
+      },
+      "search.expandRest": {
+        "p": [
+          "count"
+        ]
+      },
+      "web.noResults": {
+        "p": []
+      },
+      "web.sourcesTruncated": {
+        "p": []
+      },
+      "web.http": {
+        "p": []
+      },
+      "web.contentTruncated": {
+        "p": []
+      },
+      "details.running": {
+        "p": []
+      },
+      "queue.count": {
+        "p": [
+          "n"
+        ]
+      },
+      "queue.sending": {
+        "p": []
+      },
+      "queue.image": {
+        "p": []
+      },
+      "queue.file": {
+        "p": [
+          "name"
+        ]
+      },
+      "queue.edit": {
+        "p": []
+      },
+      "queue.edit.unsupported": {
+        "p": []
+      },
+      "queue.save": {
+        "p": []
+      },
+      "queue.cancelEdit": {
+        "p": []
+      },
+      "queue.remove": {
+        "p": []
+      },
+      "queue.steer": {
+        "p": []
+      },
+      "queue.steer.unavailable": {
+        "p": []
+      },
+      "error.sessionInUse": {
+        "p": []
+      },
+      "queue.editFailed": {
+        "p": []
+      },
+      "queue.removeFailed": {
+        "p": []
+      },
+      "queue.steerFailed": {
+        "p": []
+      },
+      "terminal.signal": {
+        "p": [
+          "signal"
+        ]
+      },
+      "terminal.exitCode": {
+        "p": [
+          "code"
+        ]
+      },
+      "terminal.noExitCode": {
+        "p": []
+      },
+      "terminal.commandLine": {
+        "p": [
+          "n"
+        ]
+      },
+      "terminal.running": {
+        "p": []
+      },
+      "terminal.failed": {
+        "p": []
+      },
+      "terminal.done": {
+        "p": []
+      },
+      "terminal.noOutput": {
+        "p": []
+      },
+      "terminal.collapseAria": {
+        "p": []
+      },
+      "terminal.expandAria": {
+        "p": [
+          "n"
+        ]
+      },
+      "terminal.expandRest": {
+        "p": [
+          "n"
+        ]
+      },
+      "terminal.sendInput": {
+        "p": []
+      },
+      "terminal.session": {
+        "p": [
+          "sessionId"
+        ]
+      }
+    },
+    "settings": {
+      "desktop.channel.title": {
+        "p": []
+      },
+      "desktop.channel.description": {
+        "p": []
+      },
+      "desktop.channel.stable": {
+        "p": []
+      },
+      "desktop.channel.nightly": {
+        "p": []
+      },
+      "desktop.channel.unavailable": {
+        "p": []
+      },
+      "desktop.channel.error": {
+        "p": []
+      },
+      "desktop.channel.readError": {
+        "p": []
+      },
+      "desktop.update.configurationFailed": {
+        "p": []
+      },
+      "desktop.channel.result.applied": {
+        "p": []
+      },
+      "desktop.channel.result.configuration": {
+        "p": []
+      },
+      "desktop.channel.details": {
+        "p": []
+      },
+      "desktop.channel.result.save": {
+        "p": []
+      },
+      "desktop.channel.result.uncertain": {
+        "p": []
+      },
+      "desktop.channel.result.format": {
+        "p": []
+      },
+      "desktop.channel.result.permission": {
+        "p": []
+      },
+      "desktop.channel.result.apply": {
+        "p": []
+      },
+      "desktop.update.configuration.read": {
+        "p": []
+      },
+      "desktop.update.configuration.format": {
+        "p": []
+      },
+      "desktop.update.configuration.channel": {
+        "p": []
+      },
+      "desktop.update.configuration.cleanup": {
+        "p": []
+      },
+      "trigger": {
+        "p": []
+      },
+      "shortcut.open": {
+        "p": []
+      },
+      "desktop.update.available": {
+        "p": []
+      },
+      "desktop.update.checking": {
+        "p": []
+      },
+      "desktop.update.progress": {
+        "p": [
+          "percent"
+        ]
+      },
+      "desktop.update.verifying": {
+        "p": []
+      },
+      "desktop.update.installing": {
+        "p": []
+      },
+      "desktop.update.ready": {
+        "p": []
+      },
+      "desktop.update.retry": {
+        "p": []
+      },
+      "desktop.update.versionDetail": {
+        "p": [
+          "label",
+          "version"
+        ]
+      },
+      "desktop.update.downloadDetail": {
+        "p": [
+          "percent",
+          "version"
+        ]
+      },
+      "desktop.update.checkFailed": {
+        "p": []
+      },
+      "desktop.update.downloadFailed": {
+        "p": []
+      },
+      "desktop.update.downloadSpaceFailed": {
+        "p": []
+      },
+      "desktop.update.downloadPermissionFailed": {
+        "p": []
+      },
+      "desktop.update.downloadBusyFailed": {
+        "p": []
+      },
+      "desktop.update.installFailed": {
+        "p": []
+      },
+      "desktop.update.checkNetworkFailed": {
+        "p": []
+      },
+      "desktop.update.downloadNetworkFailed": {
+        "p": []
+      },
+      "desktop.update.installNetworkFailed": {
+        "p": []
+      },
+      "desktop.update.fullscreenTimeout": {
+        "p": []
+      },
+      "desktop.update.stopFailed": {
+        "p": []
+      },
+      "desktop.update.tasksChanged": {
+        "p": []
+      },
+      "desktop.update.tasksUnavailable": {
+        "p": []
+      },
+      "title": {
+        "p": []
+      },
+      "close": {
+        "p": []
+      },
+      "openDocument": {
+        "p": []
+      },
+      "openDocument.error": {
+        "p": []
+      },
+      "general.nav": {
+        "p": []
+      },
+      "general.currentVersion": {
+        "p": [
+          "version"
+        ]
+      },
+      "developerTools.title": {
+        "p": []
+      },
+      "developerTools.error": {
+        "p": []
+      },
+      "developerTools.description": {
+        "p": []
+      },
+      "connection.error": {
+        "p": []
+      },
+      "connection.connecting": {
+        "p": []
+      },
+      "connection.connected": {
+        "p": []
+      },
+      "connection.reconnect": {
+        "p": []
+      },
+      "connection.restart": {
+        "p": []
+      },
+      "hostRelease.title": {
+        "p": []
+      },
+      "hostRelease.description": {
+        "p": []
+      },
+      "hostRelease.service": {
+        "p": []
+      },
+      "hostRelease.page": {
+        "p": []
+      },
+      "hostRelease.unknown": {
+        "p": []
+      },
+      "hostRelease.reload": {
+        "p": []
+      },
+      "hostRelease.later": {
+        "p": []
+      }
+    },
+    "settings.shell": {
+      "title": {
+        "p": []
+      },
+      "description": {
+        "p": []
+      },
+      "timeoutMs": {
+        "p": []
+      },
+      "timeoutMsHint": {
+        "p": []
+      },
+      "maxOutputBytes": {
+        "p": []
+      },
+      "maxOutputBytesHint": {
+        "p": []
+      },
+      "overridden": {
+        "p": []
+      },
+      "reset": {
+        "p": []
+      },
+      "readOnly": {
+        "p": []
+      },
+      "unavailable": {
+        "p": []
+      },
+      "save": {
+        "p": []
+      },
+      "saving": {
+        "p": []
+      },
+      "saveFailed": {
+        "p": []
+      },
+      "invalidNumber": {
+        "p": []
+      }
+    },
+    "model": {
+      "provider.account": {
+        "p": []
+      },
+      "command.label": {
+        "p": []
+      },
+      "command.description": {
+        "p": []
+      },
+      "option.loadError": {
+        "p": [
+          "message"
+        ]
+      },
+      "trigger.fallback": {
+        "p": []
+      },
+      "trigger.loading": {
+        "p": []
+      },
+      "trigger.selectAria": {
+        "p": []
+      },
+      "trigger.aria": {
+        "p": [
+          "model"
+        ]
+      },
+      "trigger.ariaEffort": {
+        "p": [
+          "model",
+          "effort"
+        ]
+      },
+      "menu.aria": {
+        "p": []
+      },
+      "menu.model": {
+        "p": []
+      },
+      "menu.effort": {
+        "p": []
+      },
+      "effort.providerDefault": {
+        "p": []
+      },
+      "status.loading": {
+        "p": []
+      },
+      "error.action": {
+        "p": [
+          "message"
+        ]
+      },
+      "error.sessionInUse": {
+        "p": []
+      },
+      "action.reload": {
+        "p": []
+      },
+      "warning.groupLoad": {
+        "p": [
+          "name",
+          "message"
+        ]
+      },
+      "search.placeholder": {
+        "p": []
+      },
+      "search.clear": {
+        "p": []
+      },
+      "search.empty": {
+        "p": []
+      },
+      "empty.models": {
+        "p": []
+      },
+      "empty.efforts": {
+        "p": []
+      }
+    },
+    "sidebar": {
+      "panels.unpinTooltip": {
+        "p": []
+      },
+      "panels.unpin": {
+        "p": [
+          "name"
+        ]
+      },
+      "session.new": {
+        "p": []
+      },
+      "session.new.label": {
+        "p": []
+      },
+      "toggle.open": {
+        "p": []
+      },
+      "toggle.collapse": {
+        "p": []
+      },
+      "panels.label": {
+        "p": []
+      },
+      "navigation.label": {
+        "p": []
+      },
+      "panels.more": {
+        "p": []
+      },
+      "version.copied": {
+        "p": []
+      }
+    },
+    "command": {
+      "section.add": {
+        "p": []
+      },
+      "section.commands": {
+        "p": []
+      },
+      "label.goal": {
+        "p": []
+      },
+      "label.plan": {
+        "p": []
+      },
+      "label.feedback": {
+        "p": []
+      },
+      "label.compact": {
+        "p": []
+      },
+      "label.permission": {
+        "p": []
+      },
+      "label.export": {
+        "p": []
+      },
+      "description.goal": {
+        "p": []
+      },
+      "description.plan": {
+        "p": []
+      },
+      "description.feedback": {
+        "p": []
+      },
+      "description.compact": {
+        "p": []
+      },
+      "description.permission": {
+        "p": []
+      },
+      "description.export": {
+        "p": []
+      },
+      "token.goal": {
+        "p": []
+      },
+      "token.plan": {
+        "p": []
+      },
+      "token.feedback": {
+        "p": []
+      },
+      "token.compact": {
+        "p": []
+      },
+      "token.permission": {
+        "p": []
+      },
+      "token.export": {
+        "p": []
+      },
+      "search.placeholder": {
+        "p": []
+      },
+      "search.aria": {
+        "p": []
+      },
+      "status.loading": {
+        "p": []
+      },
+      "status.applying": {
+        "p": []
+      },
+      "status.empty": {
+        "p": []
+      },
+      "overlay.aria": {
+        "p": [
+          "command"
+        ]
+      },
+      "listbox.aria": {
+        "p": [
+          "command"
+        ]
+      },
+      "notice.attachmentsUnsupported": {
+        "p": [
+          "command"
+        ]
+      }
+    },
+    "approval": {
+      "waiting": {
+        "p": []
+      },
+      "detail.aria": {
+        "p": []
+      },
+      "escalation": {
+        "p": [
+          "toolName"
+        ]
+      },
+      "reject": {
+        "p": []
+      },
+      "allow": {
+        "p": []
+      },
+      "allowOnce": {
+        "p": []
+      },
+      "allowAlways": {
+        "p": []
+      }
+    }
+  }
+}

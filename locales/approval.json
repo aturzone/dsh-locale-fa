@@ -1,0 +1,9 @@
+{
+  "waiting": "در انتظار تأیید",
+  "detail.aria": "جزئیات تأیید",
+  "escalation": "ابزار {toolName} درخواست اجرای ویژه دارد",
+  "reject": "رد",
+  "allow": "اجازه",
+  "allowOnce": "یک بار اجازه",
+  "allowAlways": "همیشه اجازه"
+}

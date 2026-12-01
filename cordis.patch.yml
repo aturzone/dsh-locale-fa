@@ -1,0 +1,7 @@
+# Persian language pack bundle patch.
+#
+# The single row mounts the package's host half; the client half is discovered
+# from the package's `dsh.client` manifest and joins the browser boot graph.
+- insert:
+    - id: locale-fa
+      name: '@aturzone/dsh-locale-fa'
